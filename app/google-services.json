@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "562318015150",
+    "project_id": "my-finances-app-51e28",
+    "storage_bucket": "my-finances-app-51e28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562318015150:android:187786c30146e3b2de4b3f",
+        "android_client_info": {
+          "package_name": "com.aistudio.financas.pessoal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562318015150-ojhbrbdjbd988t33hnotv8a3nulm6kag.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.financas.pessoal",
+            "certificate_hash": "d8f863dbbbeab4b1dfe16b64de19b8c0b69aed25"
+          }
+        },
+        {
+          "client_id": "562318015150-442r3mkmsf8vplmkfljc6tlidjsuqgg5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLBgjXqk31R8iwBlQvGvBeJVa_1L_-6a4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562318015150-442r3mkmsf8vplmkfljc6tlidjsuqgg5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
